@@ -555,7 +555,7 @@ svg {
 
     <ul>
         <li>
-            <a class="survey-btn" id="surveyLink" href="https://www.sunnysschaetze.de/home/community/umfragen">
+            <a class="survey-btn" id="surveyLink" href="https://www.sunnysschaetze.de/community/umfragen">
                 📝 Umfragen
             </a>
         </li>
@@ -627,7 +627,7 @@ link.addEventListener("click", function(e) {
 
     let d = "";
     points.forEach((p, i) => {
-        d += i === 0 ? M ${p.x} ${p.y} :  L ${p.x} ${p.y};
+        d += i === 0 ? `M ${p.x} ${p.y}` : ` L ${p.x} ${p.y}`;
     });
 
     path.setAttribute("d", d);
